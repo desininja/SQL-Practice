@@ -121,3 +121,6 @@ FROM transactions;
 ---
 
 Would you like me to generate a sample dataset and a few practice challenges so you can test these queries out in your psql terminal?
+
+
+
